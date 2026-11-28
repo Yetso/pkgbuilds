@@ -1,0 +1,13 @@
+post_install() {
+  udevadm control --reload-rules
+  udevadm trigger
+}
+
+post_upgrade() {
+  post_install
+}
+
+post_remove() {
+  rm -f /etc/udev/rules.d/60-dygma.rules
+  udevadm control --reload-rules
+}
