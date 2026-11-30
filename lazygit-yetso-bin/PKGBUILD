@@ -1,0 +1,23 @@
+# Maintainer: Yetso <dav.catoul@gmail.com>
+# Built by the release workflow of https://github.com/Yetso/lazygit (branch `yetso`):
+# upstream release + numstat in the commit files view and on collapsed directories.
+
+pkgname=lazygit-yetso-bin
+_tag=0.66.3-yetso.1   # git tag without the leading "v"
+pkgver=${_tag//-/.}   # pacman doesn't allow "-" in pkgver
+pkgrel=1
+pkgdesc='Simple terminal UI for git commands (Yetso fork)'
+arch=('x86_64')
+url='https://github.com/Yetso/lazygit'
+license=('MIT')
+depends=('git')
+provides=("lazygit=${_tag%%-*}")
+conflicts=('lazygit')
+source=("$url/releases/download/v$_tag/lazygit_${_tag}_linux_x86_64.tar.gz")
+sha256sums=('aeb54f52bc4ca3457aa139e78f3f52dfe50a0cc94063ba8780e003755e560ea0')
+
+package() {
+    install -Dm755 lazygit -t "$pkgdir/usr/bin/"
+    install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+    install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
