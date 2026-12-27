@@ -3,7 +3,7 @@
 # upstream release + numstat in the commit files view and on collapsed directories.
 
 pkgname=lazygit-yetso-bin
-_tag=0.68.0-yetso.1   # git tag without the leading "v"
+_tag=0.69.0-yetso.1   # git tag without the leading "v"
 pkgver=${_tag//-/.}   # pacman doesn't allow "-" in pkgver
 pkgrel=1
 pkgdesc='Simple terminal UI for git commands (Yetso fork)'
@@ -14,7 +14,7 @@ depends=('git')
 provides=("lazygit=${_tag%%-*}")
 conflicts=('lazygit')
 source=("$url/releases/download/v$_tag/lazygit_${_tag}_linux_x86_64.tar.gz")
-sha256sums=('0f178ea9d288edd5a1ff7463e0c3b691315982c93e67d4d57ab59b7c47b52396')
+sha256sums=('a3647eb5c5c43d8f559d1ea16d3783c1b18f580de7eb41e2112168bb5afc28bb')
 
 package() {
     install -Dm755 lazygit -t "$pkgdir/usr/bin/"

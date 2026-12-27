@@ -1,14 +1,14 @@
 pkgbase = lazygit-yetso-bin
 	pkgdesc = Simple terminal UI for git commands (Yetso fork)
-	pkgver = 0.68.0.yetso.1
+	pkgver = 0.69.0.yetso.1
 	pkgrel = 1
 	url = https://github.com/Yetso/lazygit
 	arch = x86_64
 	license = MIT
 	depends = git
-	provides = lazygit=0.68.0
+	provides = lazygit=0.69.0
 	conflicts = lazygit
-	source = https://github.com/Yetso/lazygit/releases/download/v0.68.0-yetso.1/lazygit_0.68.0-yetso.1_linux_x86_64.tar.gz
-	sha256sums = 0f178ea9d288edd5a1ff7463e0c3b691315982c93e67d4d57ab59b7c47b52396
+	source = https://github.com/Yetso/lazygit/releases/download/v0.69.0-yetso.1/lazygit_0.69.0-yetso.1_linux_x86_64.tar.gz
+	sha256sums = a3647eb5c5c43d8f559d1ea16d3783c1b18f580de7eb41e2112168bb5afc28bb
 
 pkgname = lazygit-yetso-bin
